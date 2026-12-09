@@ -1,4 +1,4 @@
-# NETZMISSION · Lernkurs 1
+# NETZMISSION · Lernkurs 1 · Version 2
 
 Selbstlernkurs Informatik, Gymnasium, Jahrgang 13: Nutzen und Eigenschaften vernetzter Informations- und Kommunikationssysteme, Klassifikation von Netzwerken, TCP/IP-Referenzmodell. Roter Faden: fiktive schulische Medienwerkstatt Campus Media. Kurs 2 (IP-Adressaufbau und DNS) ist nicht enthalten.
 
@@ -12,12 +12,16 @@ Selbstlernkurs Informatik, Gymnasium, Jahrgang 13: Nutzen und Eigenschaften vern
 
 Bei Netlify-Diensten gelten die Konditionen und Kontingente des eigenen Tarifs. Die Anwendung benötigt für Online-Konten Internet und eine erfolgreiche Function-Ausführung. Bei einer reinen statischen Vorschau funktionieren Inhalte, Aufgaben, lokaler Gastfortschritt und Galerie; die Anmeldung erfordert den Netlify-Backenddienst.
 
+## Aktualisierung von Version 1
+
+Bei einem bestehenden GitHub-/Netlify-Projekt die Dateien aus dieser ZIP im gleichen Repository ersetzen/ergänzen und erneut deployen. `TEACHER_CODE`, Blob-Store, alte Aufgaben-IDs und Gast-Speicherschlüssel bleiben unverändert. Der zusätzliche Test ist freiwillig; der Pflichtfortschritt bleibt bei 40 Aufgaben. Bestehende Konten und Fortschritte sollen dadurch erhalten bleiben; vor produktiver Aktualisierung Testkonto prüfen und ggf. Datensicherung nach dem schulischen Lösch-/Sicherungskonzept durchführen. Neue Aufgaben können zusätzlich XP bringen.
+
 ## 2. Unterricht und Materialien
 
 - 4 nummerierte Kapitel mit 12 Unterkapiteln, 8 interaktiven Schaubildern, Definitionen, Beispielen, Glossar.
-- 32 reguläre Übungen, 16 freiwillige Vertiefungsaufgaben, 4 Bonusaufgaben, 8 Testaufgaben. Jedes Unterkapitel hat 4 Übungen (1 AFB I, 2 AFB II, 1 AFB III). Die 56 Nicht-Bonus-Aufgaben inkl. Test sind 25/50/25 verteilt. Der Pflichtfortschritt umfasst 40 Aufgaben (32 Übungen + 8 Testaufgaben). Der Kurs enthält keine Bearbeitungszeitvorgaben. Umfangreiche offene Aufgaben und freiwillige Übungen können nach Bedarf genutzt werden; die Lehrkraft sollte die Passung zum verfügbaren Unterrichtsumfang vorab prüfen.
-- Aufgaben: Single Choice, Multiple Choice, Richtig/Falsch, Zuordnung, Reihenfolge per Drag-and-drop sowie Tasten für Touch und Tastatur, Freitext, FILIUS-Labore. Automatische Prüfung für geschlossene Aufgaben; Freitext mit Musterlösung und Selbstkontrolle. Musterlösungen sind nach Rückfrage sichtbar. Test ist ein Selbsttest, keine sichere Prüfung.
-- 3 Labore: A Sternnetz/Ping, B Client-Server, C HTTP und TCP/IP. Alle enthalten Original-Vorlagen und Vergleichstopologien unter `public/filius/`. Die Dateien enthalten nur Geräte, IP-Adressen und Kabel; Programme werden gemäß Arbeitsauftrag in FILIUS installiert und gestartet. Kein automatischer Import oder Bewertung von Schüler-FLS-Dateien. Die Lösung enthält zusätzlich ausführliche erwartete Beobachtungen. Dateien werden mit `tests/generate_filius.py` reproduzierbar erzeugt. Die Archive sind auf ZIP-Integrität, wohlgeformtes JavaBean-XML und konsistente Referenzen geprüft. Die Datei-Kompatibilität in einer tatsächlichen FILIUS-Installation ist **noch zu testen**. Der Kurs enthält eine manuelle Ausweichanleitung, falls das Öffnen nicht klappt.
+- 32 reguläre Übungen, 16 freiwillige Vertiefungsaufgaben, 16 Bonusaufgaben, 8 reguläre Testaufgaben und 8 freiwillige Extra-Testaufgaben (80 Aufgaben insgesamt). Alle 80 Aufgaben verfügen über individuelle Hinweise. Alle 12 Unterkapitel enthalten zusätzliche farbige Alltagsbeispiele. Jedes Unterkapitel hat 4 Übungen (1 AFB I, 2 AFB II, 1 AFB III). Die 64 Nicht-Bonus-Aufgaben inkl. beider Tests sind 25/50/25 verteilt. Der Pflichtfortschritt umfasst 40 Aufgaben (32 Übungen + 8 Testaufgaben). Der Kurs enthält keine Bearbeitungszeitvorgaben. Umfangreiche offene Aufgaben und freiwillige Übungen können nach Bedarf genutzt werden; die Lehrkraft sollte die Passung zum verfügbaren Unterrichtsumfang vorab prüfen.
+- Aufgaben: Single Choice, Multiple Choice, Richtig/Falsch, Zuordnung, Reihenfolge per Drag-and-drop sowie Tasten für Touch und Tastatur, Freitext, FILIUS-Labore. Automatische Prüfung für geschlossene Aufgaben; Freitext mit Musterlösung und Selbstkontrolle. Hinweise sind unabhängig von der Musterlösung aufklappbar und kosten keine XP. Musterlösungen sind nach Rückfrage sichtbar. Beide Tests sind Selbsttests, keine sichere Prüfung.
+- 3 Labore: A Sternnetz/Ping, B Client-Server, C HTTP und TCP/IP. Alle drei Labore und zwei freiwillige Erweiterungsversuche haben aufklappbare Schritt-für-Schritt-Anleitungen. Die drei Hauptlabore enthalten Original-Vorlagen und Vergleichstopologien unter `public/filius/`. Die Dateien enthalten nur Geräte, IP-Adressen und Kabel; Programme werden gemäß Arbeitsauftrag in FILIUS installiert und gestartet. Kein automatischer Import oder Bewertung von Schüler-FLS-Dateien. Die Lösung enthält zusätzlich ausführliche erwartete Beobachtungen. Dateien werden mit `tests/generate_filius.py` reproduzierbar erzeugt. Die Archive sind auf ZIP-Integrität, wohlgeformtes JavaBean-XML und konsistente Referenzen geprüft. Die Datei-Kompatibilität in einer tatsächlichen FILIUS-Installation ist **noch zu testen**. Der Kurs enthält eine manuelle Ausweichanleitung, falls das Öffnen nicht klappt.
 - Die Website ist responsiv gestaltet; FILIUS-Desktop-Anwendung muss auf einem geeigneten Rechner ausgeführt werden. Auf Smartphones können Inhalte und Browserübungen bearbeitet werden. Die Labore können am Rechner fortgesetzt werden.
 - XP werden einmal je erfolgreich geprüfter/selbst bestätigter Aufgabe gutgeschrieben, bleiben auch bei nachträglicher Überarbeitung bestehen und können für kosmetische Gegenstände ausgegeben werden. Fortschritt und XP sind Lernmotivation, keine objektive Benotung. 11 Galeriegegenstände (inkl. Standardavatar), Level, sichtbare Avatare, Haustiere, Accessoires, Kapitelabzeichen. Keine Bestenliste und keine kostenpflichtigen Käufe.
 - Acht Selbsteinschätzungen auf einer Skala 1–5, getrennte offene/erledigte Liste, rückgängig machbar. Antwortdokument über `Antworten / PDF` → `PDF / Drucken`, dann im Browser-/Systemdruckdialog „Als PDF speichern“ oder entsprechende mobile Teilen-/Druckfunktion wählen. Keine zusätzliche PDF-Bibliothek.
@@ -42,13 +46,13 @@ Der gemeinsame Lehrkraft-Code dient nur zur Registrierung. Er gewährt bei Kennt
 
 ## 5. Prüfprotokoll und Abnahme vor dem Unterricht
 
-Erfolgreich ausgeführt: `npm run build` (Syntaxprüfung); `npm test` (Antwortlogik, Aufgabenverteilung, XP/Galerie, Selbsteinschätzung sowie Klassenisolation, Registrierung, Passwortprüfung, Revisionskonflikt, Reset, Löschung und Passwortwechsel gegen einen simulierten Blob-Speicher). Sechs FLS-ZIP/XML-Dateien validiert. Ein Browser-Smoke-Test wurde versucht, aber der Browserzugriff in der Erstellungsumgebung war administrativ gesperrt. Kein echter Netlify-Deploy, kein npm-Download, kein FILIUS-Lauf und kein Android-/iOS-/Safari-Gerätetest in der Erstellungsumgebung möglich. Daher ist das Projekt ein vollständiger, für Netlify vorbereiteter **Abnahmekandidat**, nicht eine bereits im realen Betrieb validierte Plattform.
+Erfolgreich ausgeführt: `npm run build` (Syntaxprüfung); `npm test` (Antwortlogik, Aufgabenverteilung, XP/Galerie, Selbsteinschätzung sowie Klassenisolation, Registrierung, Passwortprüfung, Revisionskonflikt, Reset, Löschung und Passwortwechsel gegen einen simulierten Blob-Speicher). Sechs FLS-ZIP/XML-Dateien validiert. Version 2: sieben automatisierte Tests bestanden, einschließlich Vorlagenrendering mit simuliertem DOM (alle 80 Hinweise, Alltagsbeispiele, FILIUS-Anleitungen und beide Tests). Ein erneuter Chromium-Smoke-Test wurde versucht, lieferte jedoch innerhalb des Testzeitlimits keine DOM-Ausgabe. Ein echter visueller Browser-Test steht daher noch aus. Kein echter Netlify-Deploy, kein npm-Download, kein FILIUS-Lauf und kein Android-/iOS-/Safari-Gerätetest in der Erstellungsumgebung möglich. Daher ist das Projekt ein vollständiger, für Netlify vorbereiteter **Abnahmekandidat**, nicht eine bereits im realen Betrieb validierte Plattform.
 
 Vor Schülerfreigabe bitte folgende Schritte auf der echten Netlify-URL durchführen:
 
 - Gastmodus öffnen, Aufgabe lösen, Seite neu laden, Antwortbericht drucken/PDF speichern. Smartphone-Ansicht und Touch-Bedienung (Reihenfolge über Pfeile) prüfen.
 - Zwei Test-Schülerkonten derselben Klasse und ein Konto einer anderen Klasse registrieren, Lehrkraft registrieren. Bei Schüler A Aufgaben lösen, abmelden und auf anderem Gerät anmelden. Lehrkraft muss nur ihre Klasse sehen. Reset und Löschung an Testkonten prüfen; Passwort zurücksetzen und Änderung erzwingen.
-- Alle sechs FLS-Dateien in der schuleigenen FILIUS-Version öffnen; A Ping, B einfacher Client/Server, C HTTP/Datenaustausch praktisch nachvollziehen. Gegebenenfalls mit der schulischen Version neu speichern.
+- Alle sechs FLS-Dateien in der schuleigenen FILIUS-Version öffnen; A Ping, B einfacher Client/Echo-Server, C HTTP/Datenaustausch praktisch nachvollziehen. Gegebenenfalls mit der schulischen Version neu speichern.
 - Datenschutz, Impressum, KI-Nachweis, Aufgaben und Musterlösungen redaktionell freigeben. Testkonten entfernen und den Kurslink erst danach an die Klasse weitergeben.
 
 ## 6. Fachliche/technische Grundlagen und Links
@@ -61,3 +65,18 @@ Die fachliche Grundlage ist der im Auftrag genannte Lehrplanabschnitt samt vorau
 - Netlify Blobs: https://docs.netlify.com/build/data-and-storage/netlify-blobs/
 - Netlify Functions / Variablen: https://docs.netlify.com/build/functions/environment-variables/
 - KI-Kennzeichnung: https://www.uni-hamburg.de/lehre-navi/lehrende/orientierungsrahmen-gki
+
+- FILIUS-Bedienung (Echo-Server, einfacher Client und Datenaustauschanzeige): https://fachportal.lernnetz.de/sh/faecher/informatik/aktuelles/erste-schritte-mit-filius.html
+
+
+## Neuerungen in Version 2.1
+
+- Neues Abschlusskapitel **Lernübersichten**
+- Umfassende Zusammenfassungen zu allen vier fachlichen Missionen
+- Zusätzliche interaktive Wiederholungsschaubilder
+- Kompetenzorientierter Schnellcheck zur Testvorbereitung
+- Direkte Sprungmöglichkeiten zurück in die passenden Kapitel
+
+## Prüfhinweis
+
+Auch in dieser Version wurden die automatisierten Tests erfolgreich ausgeführt. Nicht praktisch getestet werden konnten weiterhin das echte Netlify-Deployment in Ihrer Zielumgebung sowie das Öffnen der `.fls`-Dateien in einer lokal installierten FILIUS-Version. Prüfen Sie diese Punkte bitte vor dem Einsatz mit einer Lerngruppe.
